@@ -7,6 +7,6 @@
 - [Q00006](Q00006) (can reassign value to the immutable same variable name?)
 - [Q00007](Q00007) (declare and initialize mutable variable with one line, and reassign/use mutable variable)
 - [Q00008](Q00008) (declare and initialize mutable variable with two or more lines, and reassign/use mutable variable)
-- [Q00009](Q00009) (convert numeric type)
+- [Q00009](Q00009) (convert between numeric types)
 - [Q0000](Q0000) ()
 - [Q0000](Q0000) ()
